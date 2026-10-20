@@ -17,7 +17,7 @@ public class DataCheck {
 
             if (cmp < 0) System.out.println("last date");
             else if (cmp > 0) System.out.println("future date");
-            else System.out.println("normal date");
+            else System.out.println("current date");
             long diffDays = (input.getTime() - now.getTime()) / (1000 * 60 * 60 * 24);
             System.out.println("Difference: " + diffDays + " d");
         } catch (ParseException e) {
