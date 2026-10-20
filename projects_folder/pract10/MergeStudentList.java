@@ -15,7 +15,7 @@ public class MergeStudentList {
         list2.add(new Student("Iris", "Jones", "Math", 4, "M-401"));
         List<Student> merged = new ArrayList<>(list1);
         merged.addAll(list2);
-        System.out.println("До сортировки:");
+        System.out.println("Before:");
         merged.forEach(System.out::println);
         merged.sort(Comparator.comparing(Student::getFirstName));
         System.out.println("\nAfter sorting by name:");
