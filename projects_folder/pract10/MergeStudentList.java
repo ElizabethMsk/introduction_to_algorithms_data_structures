@@ -17,7 +17,7 @@ public class MergeStudentList {
         merged.addAll(list2);
         System.out.println("Before:");
         merged.forEach(System.out::println);
-        merged.sort(Comparator.comparing(Student::getFirstName));
+        merged.sort((s1, s2) -> s1.getFirstName().compareTo(s2.getFirstName()));
         System.out.println("\nAfter sorting by name:");
         merged.forEach(System.out::println);
         merged.sort((s1, s2) -> Integer.compare(s2.getYear(), s1.getYear()));
