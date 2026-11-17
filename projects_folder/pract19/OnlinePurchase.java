@@ -2,7 +2,7 @@ package pract19;
 
 class InvalidInnException extends Exception {
     public InvalidInnException(String message) {
-        super(message); // передаем сообщение родительскому классу
+        super(message);
     }
 }
 class Client {

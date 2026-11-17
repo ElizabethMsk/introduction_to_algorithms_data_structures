@@ -35,7 +35,6 @@ class GenericBoxes<T extends Comparable<T>, V extends Animal & Serializable, K e
 
 public class GenericBox {
     public static void main(String[] args) {
-        // T = String (Comparable), V = Cat (Animal + Serializable), K = Integer (Number)
         GenericBoxes<String, Cat, Integer> box =
                 new GenericBoxes<>("Hello", new Cat("Barsik"), 42);
 

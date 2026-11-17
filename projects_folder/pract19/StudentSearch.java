@@ -35,7 +35,7 @@ class StudentManager {
     }
     public Student findByName(String name) throws StudentNotFoundException {
         for (Comparable obj : students) {
-            Student s = (Student) obj; // приводим интерфейс к классу
+            Student s = (Student) obj;
             if (s.name.equalsIgnoreCase(name)) {
                 return s;
             }
@@ -56,7 +56,7 @@ public class StudentSearch {
         for (Comparable s : students) {
             System.out.println(s);
         }
-        System.out.println("\n--- Поиск ---");
+        System.out.println("\nПоиск");
         try {
             Student found = manager.findByName("Иванов Иван");
             System.out.println("Найден: " + found);
