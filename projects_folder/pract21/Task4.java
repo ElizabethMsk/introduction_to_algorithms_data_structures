@@ -14,7 +14,6 @@ public class Task4 {
             for (File f : files) {
                 fileList.add(f);
             }
-
             System.out.println("Первые 5 элементов каталога '" + directoryPath + "':");
             int limit = Math.min(5, fileList.size());
             for (int i = 0; i < limit; i++) {
