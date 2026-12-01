@@ -40,7 +40,8 @@ class CalcView extends JFrame {
         setTitle("RPN Калькулятор (MVC)");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new FlowLayout());
-        display.setEditable(false);
+        display.setEditable(true);
+        display.setText("");
         add(new JLabel("Выражение:"));
         add(display);
         add(calcBtn);
